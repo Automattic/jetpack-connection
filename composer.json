@@ -1,76 +1,76 @@
 {
 	"name": "automattic/jetpack-connection",
 	"description": "Everything needed to connect to the Jetpack infrastructure",
-	"type": "jetpack-library",
 	"license": "GPL-2.0-or-later",
+	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-a8c-mc-stats": "^4.1.0",
-		"automattic/jetpack-admin-ui": "^0.18.3",
-		"automattic/jetpack-assets": "^5.0.27",
-		"automattic/jetpack-constants": "^4.0.1",
-		"automattic/jetpack-feature-flags": "^0.2.1",
-		"automattic/jetpack-ip": "^0.8.1",
-		"automattic/jetpack-roles": "^4.0.1",
-		"automattic/jetpack-status": "^7.1.4",
-		"automattic/jetpack-redirect": "^4.0.1"
+		"automattic/jetpack-a8c-mc-stats": "^4.1.1-alpha",
+		"automattic/jetpack-admin-ui": "^0.18.4-alpha",
+		"automattic/jetpack-assets": "^5.0.28-alpha",
+		"automattic/jetpack-constants": "^4.0.2-alpha",
+		"automattic/jetpack-feature-flags": "^0.2.2-alpha",
+		"automattic/jetpack-ip": "^0.8.2-alpha",
+		"automattic/jetpack-redirect": "^4.0.2-alpha",
+		"automattic/jetpack-roles": "^4.0.2-alpha",
+		"automattic/jetpack-status": "^7.1.5-alpha"
 	},
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^4.0.0",
+		"automattic/jetpack-wp-abilities": "^0.3.3-alpha",
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
 		"brain/monkey": "^2.6.2",
-		"automattic/jetpack-wp-abilities": "^0.3.2",
-		"automattic/phpunit-select-config": "^1.0.12"
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
 	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"autoload": {
-		"files": [
-			"actions.php"
-		],
 		"classmap": [
 			"legacy",
 			"src/",
 			"src/webhooks",
 			"src/identity-crisis"
+		],
+		"files": [
+			"actions.php"
 		]
 	},
-	"scripts": {
-		"build-production": [
-			"pnpm run build-production"
-		],
-		"build-development": [
-			"pnpm run build"
-		],
-		"phpunit": [
-			"phpunit-select-config phpunit.#.xml.dist --colors=always"
-		],
-		"test-php": "@composer phpunit",
-		"test-js": [
-			"pnpm run test"
-		],
-		"test-js-coverage": "pnpm run test-coverage",
-		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\""
-	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
 	"extra": {
-		"mirror-repo": "Automattic/jetpack-connection",
-		"textdomain": "jetpack-connection",
-		"version-constants": {
-			"::PACKAGE_VERSION": "src/class-package-version.php"
+		"branch-alias": {
+			"dev-trunk": "9.24.x-dev"
 		},
 		"changelogger": {
 			"link-template": "https://github.com/Automattic/jetpack-connection/compare/v${old}...v${new}"
-		},
-		"branch-alias": {
-			"dev-trunk": "9.24.x-dev"
 		},
 		"dependencies": {
 			"test-only": [
 				"packages/licensing",
 				"packages/sync"
 			]
+		},
+		"mirror-repo": "Automattic/jetpack-connection",
+		"textdomain": "jetpack-connection",
+		"version-constants": {
+			"::PACKAGE_VERSION": "src/class-package-version.php"
 		}
+	},
+	"scripts": {
+		"build-development": [
+			"pnpm run build"
+		],
+		"build-production": [
+			"pnpm run build-production"
+		],
+		"phpunit": [
+			"phpunit-select-config phpunit.#.xml.dist --colors=always"
+		],
+		"test-js": [
+			"pnpm run test"
+		],
+		"test-js-coverage": "pnpm run test-coverage",
+		"test-php": "@composer phpunit",
+		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\""
 	}
 }

@@ -5,19 +5,19 @@
 	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-a8c-mc-stats": "^4.1.1-alpha",
-		"automattic/jetpack-admin-ui": "^0.18.4-alpha",
-		"automattic/jetpack-assets": "^5.0.28-alpha",
-		"automattic/jetpack-constants": "^4.0.2-alpha",
-		"automattic/jetpack-feature-flags": "^0.2.2-alpha",
-		"automattic/jetpack-ip": "^0.8.2-alpha",
-		"automattic/jetpack-redirect": "^4.0.2-alpha",
-		"automattic/jetpack-roles": "^4.0.2-alpha",
-		"automattic/jetpack-status": "^7.1.5-alpha"
+		"automattic/jetpack-a8c-mc-stats": "^4.1.1",
+		"automattic/jetpack-admin-ui": "^0.18.4",
+		"automattic/jetpack-assets": "^5.0.28",
+		"automattic/jetpack-constants": "^4.0.2",
+		"automattic/jetpack-feature-flags": "^0.2.2",
+		"automattic/jetpack-ip": "^0.8.2",
+		"automattic/jetpack-redirect": "^4.0.2",
+		"automattic/jetpack-roles": "^4.0.2",
+		"automattic/jetpack-status": "^7.1.5"
 	},
 	"require-dev": {
-		"automattic/jetpack-wp-abilities": "^0.3.3-alpha",
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/jetpack-wp-abilities": "^0.3.3",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"brain/monkey": "^2.6.2",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},

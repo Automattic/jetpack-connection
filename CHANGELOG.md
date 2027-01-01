@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Handle site creation detection when there are no posts or admins.
 - REST API: Return a 403 error instead of a 500 when the site has no WordPress.com site ID.
 
 ## [9.25.0] - 2026-12-28

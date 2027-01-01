@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Handle site creation detection when there are no posts or admins.
+- Prevent PHP errors by limiting direct access to files.
 - Prevent PHP errors when handling malformed data.
 - REST API: Return a 403 error instead of a 500 when the site has no WordPress.com site ID.
 
